@@ -1,0 +1,61 @@
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('question');
+    CKEDITOR.config.height = 300;
+
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('a');
+    CKEDITOR.config.height = 300;
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('b');
+    CKEDITOR.config.height = 300;
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('c');
+    CKEDITOR.config.height = 300;
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('d');
+    CKEDITOR.config.height = 300;
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('e');
+    CKEDITOR.config.height = 300;
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('f');
+    CKEDITOR.config.height = 300;
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('g');
+    CKEDITOR.config.height = 300;
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('h');
+    CKEDITOR.config.height = 300;
+
+});
+$(function () {
+    //CKEditor
+    CKEDITOR.replace('ans_description');
+    CKEDITOR.config.height = 300;
+
+});

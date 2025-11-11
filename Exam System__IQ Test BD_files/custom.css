@@ -1,0 +1,493 @@
+body{
+    /*background-image: url('/public/images/background.jpg');*/
+}
+
+
+.nav-tabs>li>a {
+    background-color: #333333;
+    border-color: #777777;
+    color:#fff;
+}
+
+/* active tab color */
+.nav-tabs>li.active>a, .nav-tabs>li.active>a:hover, .nav-tabs>li.active>a:focus {
+    color: #fff;
+    background-color: #666;
+    border: 1px solid #888888;
+}
+
+/* hover tab color */
+.nav-tabs>li>a:hover {
+    border-color: #000000;
+    background-color: #111111;
+}
+.services{
+    border-radius: 5px;
+    height: 110px !important;
+}
+.category-box{
+    /*border-radius: 5px;*/
+    /*padding: 15px;*/
+    padding-bottom: 20px;
+    padding-left: 20px;
+    /*height: 90px !important;*/
+    /*background: whitesmoke;*/
+}
+
+.desc{
+    font-size: 14px !important;
+    padding: 10px;
+    font-family: Arial;
+
+    /*height: 55px !important;*/
+}
+
+/*#questionModels{*/
+    /*font: small-caption;*/
+    /*font-family: "Open Sans", Arial, sans-serif;*/
+    /*font-size: 13px;*/
+
+/*}*/
+
+.custom-type-container{
+    border-radius: 10px;
+    border: 1px solid forestgreen;
+}
+.custom-btn{
+    padding-bottom: 20px;
+    margin-left: -15px
+}
+.btn-back .btn:hover {
+    background: #000 !important;
+    border-color:  #000 !important;
+
+}
+.btn-add .btn:hover {
+    background: green !important;
+    border-color:  green !important;
+
+}
+
+#colorlib-services.table-container{
+    border:1px solid green;
+    background-color:white;
+    padding:5px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom:30px;
+    border-radius: 5px
+}
+
+#colorlib-services.form-container{
+    padding:10px;margin-left: 15px;margin-right: 15px;margin-bottom:30px;
+}
+
+.custom-form{
+    padding:10px;border:1px solid green;background-color:white;border-radius: 5px
+}
+.custom-form-input{
+    background-color: white;
+    border-color: green;
+    border-radius: 5px;
+    height: 50px;
+}
+.custom-form-input:focus{
+    outline: none!important;
+    border-color: forestgreen!important;
+    background-color: white!important;
+    box-shadow: 0 0 5px forestgreen;
+}
+
+.flip-card {
+    background-color: transparent;
+    font-family: Arial;
+    /*width: 300px;*/
+    height: 100px;
+    perspective: 1300px;
+    /*border-radius: 5px;*/
+}
+
+.flip-card-inner {
+    position: relative;
+    /*width: 100%;*/
+    height: 100px;
+    text-align: center;
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d;
+
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+    /*transform: scale(-1,1);*/
+}
+
+
+.flip-card-front, .flip-card-back {
+    border-radius: 5px;
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    backface-visibility: hidden;
+}
+
+.flip-card-front {
+    background-color: #2980b9;
+    color: white;
+    height: 100px;
+    z-index: 1;
+
+}
+
+.flip-card-back {
+    height: 100px;
+    background-color: #4cae4c;
+    color: red;
+    /*-webkit-transform: rotateY(180deg);*/
+    /*-moz-transform: rotateY(180deg);*/
+    /*-ms-transform: rotateY(180deg);*/
+    transform: rotateY(180deg);
+    z-index: 1;
+
+}
+.flip-card-back a {
+    /*border: 1px solid black;*/
+    padding: 10px;
+    color: white;
+
+}
+
+.flip-card-back a:hover {
+    color: red;
+}
+
+/*------------DATA TABLES----------*/
+
+.dataTables_filter input {
+    background-color: white!important;
+    border-color: lightgrey;
+    border-radius: 5px;
+}
+
+.dataTables_filter input:focus {
+    border-color: grey;
+    box-shadow: 0 0 2px grey;
+}
+
+.dataTables_length select{
+    height: 32px;
+    border-radius: 5px;
+}
+
+/*-----LOGIN PANEL----------*/
+
+.login-input{
+    border-radius:4px;
+    border-color:green;
+    height:40px!important;
+    background-color: white;
+}
+.login-input:focus{
+    border-color:green;
+    box-shadow: 0 0 4px green;
+    background-color: white;
+}
+
+/*------------------------EXAM PAGE----------------------*/
+
+.exam-pagination {
+    display: inline-block;
+}
+
+.exam-pagination a {
+    height: 27px;
+    width: 35px;
+    color: black;
+    float: left;
+    text-decoration: none;
+    transition: background-color .3s;
+    border: 1px solid black;
+    margin: 2px 5px;
+    background-color: white;
+}
+
+.exam-pagination a.active {
+    background-color: #4CAF50;
+    color: black;
+    border: 1px solid #4CAF50;
+}
+
+.exam-pagination a.skipped {
+    background-color: yellow;
+    color: black;
+    border: 1px solid yellow;
+}
+
+.exam-pagination a.current {
+    background-color: #1d68a7!important;
+    color: white;
+    border: 1px solid blue;
+}
+
+.exam-pagination a.answered {
+    background-color: #4CAF50;
+    color: #fff;
+    border: 1px solid #4CAF50;
+}
+.exam-pagination a.wrong {
+    background-color: red;
+    color: #fff;
+    border: 1px solid red;
+}
+.exam-pagination a.not {
+    background-color: white;
+    color: #fff;
+    border: 1px solid #23272b;
+}
+
+
+
+/*.exam-pagination a:hover:not(.active) {background-color: #ddd;}*/
+
+.exam-pagination a.skipped:hover{
+    background-color: yellow;
+}
+
+.exam-pagination a.current:hover{
+    background-color: #1d68a7;
+}
+.question-row{
+    display: none;
+}
+.question-row:first-child {
+    display: block;
+}
+.colorlib-nav .upper-menu {
+
+    background: #25282a;
+
+
+}
+
+/*-------------------------------MENU----------------------------------*/
+.cat_btn{
+    padding:5px;
+    width:160px;
+    color: black;
+}
+.cat_btn:hover{
+    color: red;
+    font-size: medium;
+}
+
+
+.dropdown-menu {
+    top:35px;
+    /*left: 2px;*/
+    background-color: black;
+    /*background-color: teal;*/
+}
+
+.dropdown:hover>.dropdown-menu {
+    display: block;
+    /*background-color: red;*/
+}
+
+.dropdown-menu>li a{
+    /*background-color: teal;*/
+    color: white;
+    /*border-radius:2px;*/
+    height: 30px;
+}
+
+.dropdown-menu>li a:hover{
+    background-color: black;
+    /*color: green;*/
+    color: chartreuse;
+    /*font-weight: bold;*/
+}
+
+.dropdown-submenu {
+    position: relative;
+    /*background: forestgreen;*/
+}
+
+.dropdown-submenu>.dropdown-menu {
+    top: 30px;
+    left: 25%;
+    margin-top: -6px;
+    margin-left: 2px;
+    /*-webkit-border-radius: 0 6px 6px 6px;*/
+    /*-moz-border-radius: 0 6px 6px;*/
+    /*border-radius: 6px 6px 6px 6px;*/
+    background-color: teal;
+}
+
+.dropdown-submenu:hover>.dropdown-menu {
+    display: block;
+    /*background-color: blue;*/
+}
+.dropdown-submenu:hover>.dropdown-menu li a{
+    /*display: block;*/
+    background-color: teal;
+}
+
+.dropdown-submenu>a:after {
+    display: block;
+    content: " ";
+    float: right;
+    width: 0;
+    height: 0;
+    border-color: transparent;
+    border-style: solid;
+    border-width: 5px 0 5px 5px;
+    border-left-color: #ccc;
+    /*border-left-color: chartreuse;*/
+    margin-top: 5px;
+    margin-right: -10px;
+}
+
+.dropdown-submenu:hover>a:after {
+    /*border-left-color: #fff;*/
+    border-left-color: chartreuse;
+}
+
+.dropdown-submenu.pull-left {
+    float: none;
+}
+
+.dropdown-submenu.pull-left>.dropdown-menu {
+    left: -100%;
+    margin-left: 10px;
+    -webkit-border-radius: 6px 0 6px 6px;
+    -moz-border-radius: 6px 0 6px 6px;
+    border-radius: 6px 0 6px 6px;
+}
+/*------------------admin logout--------------------------------*/
+
+
+
+/*-----------------MENU END------------------------*/
+
+
+
+/**********************test review page***********************/
+
+
+.right, .correct-answer{
+    color:green;
+}
+
+.wrong{
+    color:red;
+}
+.wrong:hover{
+    color:red;
+}
+
+#buy_now{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    -webkit-animation-name: example; /* Safari 4.0 - 8.0 */
+    -webkit-animation-duration: 1s; /* Safari 4.0 - 8.0 */
+    -webkit-animation-iteration-count: infinite; /* Safari 4.0 - 8.0 */
+    animation-name: example;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+#expired{
+    /*width: 100px;*/
+    /*height: 100px;*/
+    position: relative;
+    -webkit-animation-name: example; /* Safari 4.0 - 8.0 */
+    -webkit-animation-duration: 1s; /* Safari 4.0 - 8.0 */
+    -webkit-animation-iteration-count: infinite; /* Safari 4.0 - 8.0 */
+    animation-name: example;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+/* Safari 4.0 - 8.0 */
+@-webkit-keyframes example {
+    0%   {color:red;}
+    25%  {color:yellow;}
+    50%  {color:blue;}
+    75%  {color:green;}
+    100% {color:red;}
+}
+
+/* Standard syntax */
+@keyframes example {
+    0%   {color:red;}
+    25%  {color:red;}
+    50%  {color:red;}
+    75%  {color:red;font-weight:bold}
+    100% {color:red;}
+}
+
+#result_summary{
+    border: 1px solid black;
+    border-collapse: collapse;
+    background: white;
+}
+#result_summary th,td{
+    padding: 10px;
+    text-align: center;
+}
+#result_summary th{
+    font-size: 13px;
+
+}
+
+/*.question-row>radio{*/
+/*background-color: red;*/
+/*}*/
+
+#colorlib-footer{
+    padding-top: 3em;
+}
+/*#important_link{*/
+    /*font-size: 12px;*/
+/*}*/
+/*#important_link li a:hover{*/
+   /*color: lawngreen;*/
+    /*text-decoration: underline;*/
+
+/*}*/
+
+#login_regiter:hover{
+    text-decoration: underline;
+}
+
+.row-pb-md {
+    padding-bottom: 0em !important;
+}
+.menu-1 ul li a{
+    color:white;
+}
+.colorlib-nav-toggle{
+    background: forestgreen;
+    padding-left: 10px;
+}
+/*.colorlib-nav-toggle.colorlib-nav-white > i {*/
+
+    /*color: white;*/
+    /*background: forestgreen;*/
+
+/*}*/
+
+#categoryTypes,#categoryTypes1,#questionModels{
+    font-size: small;color:black
+}
+
+#noselect {
+    -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+    -khtml-user-select: none; /* Konqueror HTML */
+    -moz-user-select: none; /* Firefox */
+    -ms-user-select: none; /* Internet Explorer/Edge */
+    user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome and Opera */
+}
